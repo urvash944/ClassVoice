@@ -1,4 +1,4 @@
-vercel link: https://class-voice-six.vercel.app/
+Classvoice link: https://class-voice-six.vercel.app/
 
 # React + Vite
 
